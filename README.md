@@ -26,6 +26,18 @@ I enjoy building practical software that connects reliable backend systems with 
 | AI & ML | OpenAI API, prompt engineering, NLP, OCR, TF-IDF, Naive Bayes |
 | Tools | Git, Streamlit, Apify, n8n |
 
+### Latest project — ZippSalon CRM
+
+**Sales CRM frontend** · Private repository
+
+A React-based sales management application that brings lead tracking, task management, reporting dashboards, and user administration into one interface.
+
+- Modular, reusable frontend components and responsive layouts.
+- Permission-aware navigation, protected routes, and API integration.
+- Technology stack: React, JavaScript, Vite, React Router, Axios, and Tailwind CSS.
+
+*Source code and internal documentation are kept private.*
+
 ### Selected public projects
 
 | Project | Overview | Stack |
