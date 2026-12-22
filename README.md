@@ -30,9 +30,8 @@ I enjoy building practical software that connects reliable backend systems with 
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| [React User Management System](https://github.com/yash-raghu/react-user-management-system-) | React-based user management application | React, Vite, React Router |
+| [React User Management Dashboard](https://github.com/yash-raghu/react-user-management-system-) | Full-stack user management with authentication, CRUD, search, filters and pagination | React, Express, MySQL, JWT |
 | [Library Management System](https://github.com/yash-raghu/Library-Management-System) | Database-backed library management application | Node.js, Express, EJS, MongoDB |
-| [Weather App](https://github.com/yash-raghu/Weather-app) | Weather information application | |
 
 ### AI & automation experience
 
